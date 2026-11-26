@@ -1,7 +1,7 @@
 export_alias() {
   local name=$1
   shift
-  local alias_dir="$PWD/.envrc-aliases"
+  local alias_dir="$PWD/.direnv/aliases"
   local target="$alias_dir/$name"
   local oldpath="$PATH"
 
